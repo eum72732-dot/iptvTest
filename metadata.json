@@ -1,0 +1,5 @@
+{
+  "name": "Perfect IPTV Player",
+  "description": "A modern IPTV player that automatically loads your favorite playlist on startup.",
+  "requestFramePermissions": []
+}
